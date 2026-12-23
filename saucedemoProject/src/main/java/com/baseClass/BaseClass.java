@@ -50,6 +50,7 @@ public class BaseClass {
 		driver.manage().window().maximize();
 		// implicitly wiat
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
+		//before method
 	}
 
 	@BeforeMethod
