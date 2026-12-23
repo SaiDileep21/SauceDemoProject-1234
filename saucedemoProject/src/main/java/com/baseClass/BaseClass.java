@@ -59,6 +59,8 @@ public class BaseClass {
         String USERNAME = property.readDataFromProperty("username");
         String PASSWORD = property.readDataFromProperty("password");
 
+		//navigat to the url
+
 		driver.get(URL);
 		//locate the un
 		LoginClass login=new LoginClass(driver);
